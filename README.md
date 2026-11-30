@@ -24,11 +24,11 @@ Lakshmangarh (Sikar), Rajasthan - 332311
 <br>
 
 <table width="90%">
-  <tr><td width="45%"><b>Enrollment Number</b></td><td><b>240074</b></td></tr>
-  <tr><td><b>Name</b></td><td><b>Palak Khandelwal</b></td></tr>
+  <tr><td width="45%"><b>Enrollment Number</b></td><td><b>240085</b></td></tr>
+  <tr><td><b>Name</b></td><td><b>Rashi Shrivastava</b></td></tr>
   <tr><td><b>Program</b></td><td><b>B.Tech</b></td></tr>
   <tr><td><b>Year</b></td><td><b>3<sup>rd</sup></b></td></tr>
-  <tr><td><b>Course Code</b></td><td><b>ENTER COURSE CODE</b></td></tr>
+  <tr><td><b>Course Code</b></td><td><b>CS 23,351</b></td></tr>
   <tr><td><b>Submitted To</b></td><td><b>Dr. P. K. Bishnoi</b></td></tr>
 </table>
 
