@@ -29,6 +29,7 @@ Lakshmangarh (Sikar), Rajasthan - 332311
   <tr><td><b>Program</b></td><td><b>B.Tech</b></td></tr>
   <tr><td><b>Year</b></td><td><b>3<sup>rd</sup></b></td></tr>
   <tr><td><b>Course Code</b></td><td><b>CS 23,351</b></td></tr>
+  <tr><td><b>Batch</b></td><td><b>A2</b></td></tr>
   <tr><td><b>Submitted To</b></td><td><b>Dr. P. K. Bishnoi</b></td></tr>
 </table>
 
